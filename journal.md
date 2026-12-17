@@ -79,3 +79,49 @@ Je pense que main et origin/main vont avancer vers le nouveau commit apres git f
 |/  
 * 9fe7e34 Ajout d'une ligne sur feature-a
 * 1e69eca Premier commit
+etpae 11 
+To github.com:Julesrobotics/demo-git-pineau.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'github.com:Julesrobotics/demo-git-pineau.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+etape 13
+17/12/2026 08:47:09
+push refuser car B a fait un nouveau commit que A ne connait pas
+To github.com:Julesrobotics/demo-git-pineau.git
+ ! [rejected]        main -> main (stale info)
+error: failed to push some refs to 'github.com:Julesrobotics/demo-git-pineau.git'
+etape14
+* e9840e0 ajout idees par B
+* d8cb89d modif readme par a
+| * bebe69d correction readme par a
+|/  
+* 3a9d94c fin tp05
+* 81030fe Update README.md
+* 1127ecb Update README.md
+* f800734 Ajout du README
+* 8eef4c8 Final TP4
+*   969373e resolution confliti
+|\  
+| * 71d73b3 modif feature c
+* | 1a11d62 modif 1er ligne main
+|/  
+*   1f29dc4 Merge branch 'feature-b'
+|\  
+| * 22fd8e9 Ajout d'une ligne sur feature-b
+* | 76f1355 ajout d'un autre fichier sur le main
+|/  
+* 9fe7e34 Ajout d'une ligne sur feature-a
+* 1e69eca Premier commit
+apres fetch, git va changer de branche et suprrimer tout le travail de B
+etape 15
+j'ai modifié le message du readme ce qui a provoquer un conflit
+j'ai modifié le message pour qu'il n'y ai plus de conflit
+les deux dev on modifier## Etape 18 - Tracabilite
+URL du commit :
+https://github.com/Julesrobotics/demo-git-pineau/commit/8f422b60c82cea0c3741023db3670d9a47646092
+URL de l'issue :
+https://github.com/Julesrobotics/demo-git-pineau/issues/1
+L'issue a ete fermee automatiquement grace au mot-cle Closes #1 dans le message du commit.
