@@ -7,3 +7,9 @@ deuxiéme modif depuis git web
 
 modif realiser par dev A
 
+- git push
+- git pull
+- git fetch
+- git commit --amend
+- git push --force-with-lease
+- git rebase
